@@ -34,8 +34,3 @@ The graph has 2 groups of settings, the first (red) one changes what type of str
 ![graph](https://user-images.githubusercontent.com/63049433/181208645-e9bd7be2-7da7-4b48-bf8f-c34e297e1c18.png)
 
 If you want a more in depth explanation, the groups have hover tooltips and both the graph and its settings are described in the **graph** tab of the info.
-
-***
-# help
-
-If there are any questions you might have message me on any of the platforms mentioned in **about** tab of the info.
