@@ -2,4 +2,3 @@
 * [select champions](https://github.com/asasinmode/collector/wiki#select-champions)
 * [select items and level](https://github.com/asasinmode/collector/wiki#select-items-and-level)
 * [graph](https://github.com/asasinmode/collector/wiki#graph)
-* [help](https://github.com/asasinmode/collector/wiki#help)
